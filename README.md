@@ -2,7 +2,7 @@
 
 **Robotics R&D Engineer** at Compositadour, Bayonne, France.
 
-I work on robotics and automation, in particular robotic welding automation, and I use Rhino / Grasshopper to connect robots, sensors and tools.
+I work on robotics and automation, in particular robotic welding automation.
 
 ## Contact
 
